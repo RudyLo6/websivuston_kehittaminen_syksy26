@@ -29,51 +29,55 @@
   background-color: #94191e;
 }
 
- /* Fonttien säätely*/
+/* Fonttien säätely*/
 body {
-  font-family: 'Inter', sans-serif;
+  font-family: "Inter", sans-serif;
   line-height: 1.6;
   background-color: var(--background-color);
   color: var(--text-color);
 }
 
-h1, h2, h3, nav h2 {
-  font-family: 'Oswald', sans-serif;
+h1,
+h2,
+h3,
+nav h2 {
+  font-family: "Oswald", sans-serif;
   font-weight: 600;
-
 }
 
 .destination-hero h1 {
-  font-family: 'Oswald', sans-serif;
+  font-family: "Oswald", sans-serif;
   font-weight: 600;
   font-size: 3.5rem;
 }
 
-p{
-  font-family: 'Inter', sans-serif;
+p {
+  font-family: "Inter", sans-serif;
   font-weight: 500;
   line-height: 1.7;
-  color: var(--text-color)
+  color: var(--text-color);
 }
 
 .hero-content p {
   color: var(--white-color);
-  font-family: 'Oswald', sans-serif;
+  font-family: "Oswald", sans-serif;
   font-weight: 600;
 }
 
-.hero-content h1, .hero-content p {
+.hero-content h1,
+.hero-content p {
   text-shadow: 2px 2px 6px rgba(0, 0, 1, 1);
 }
 
-h2, h3 {
+h2,
+h3 {
   color: var(--primary-color);
   margin-bottom: 25px;
 }
 
 .primary-button {
-    font-family: 'Oswald', sans-serif;
-    font-weight: 400;
+  font-family: "Oswald", sans-serif;
+  font-weight: 400;
 }
 
 /* Navigation Bar */
@@ -383,14 +387,14 @@ nav ul li a:hover {
 .destination-hero .hero-content {
   position: relative;
   z-index: 2;
-  color: var(--white-color)
+  color: var(--white-color);
 }
 
 .destination-hero h1 {
   font-size: 3.5rem;
-  margin-bottom: 15px   
+  margin-bottom: 15px;
 }
 
 .destination-hero p {
-  font-size: 1.2rem
+  font-size: 1.2rem;
 }
