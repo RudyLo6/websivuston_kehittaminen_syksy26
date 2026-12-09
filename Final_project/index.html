@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hong Kong Guide</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navigation bar starts here -->
+    <header>
+      <nav>
+        <h2>HONG KONG GUIDE</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="food.html">Food</a></li>
+          <li><a href="traveltips.html">Travel Tips</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main content starts here  -->
+    <main>
+      <!-- Hero section -->
+      <section class="hero">
+        <video autoplay muted loop class="hero-video">
+          <source src="videos/Hong Kong Video Hero.mp4" type="video/mp4" />
+        </video>
+
+        <div class="hero-content">
+          <h1>Discover Hong Kong</h1>
+          <p>Explore the city where tradition meets modern life.</p>
+          <a href="destinations.html" class="btn">Explore Destinations</a>
+        </div>
+      </section>
+
+      <!-- Introduction section -->
+      <section class="introduction">
+        <h2>Welcome to Hong Kong</h2>
+        <p>
+          Hong Kong is a vibrant city known for its stunning skyline, rich
+          culture, traditional markets and an amazing cuisine. Whether you enjoy
+          exploring a busy street or relaxing by the harbour, Hong Kong has
+          something for everyone.
+        </p>
+      </section>
+
+      <!-- Featured Destinations -->
+      <section class="featured container">
+        <!-- container bootstrapin joka keskittää-->
+        <h2>Explore Hong Kong</h2>
+
+        <div class="row">
+          <!-- Bootstrapin rivi, johon tulee kolme saraketta/riviä-->
+
+          <div class="col-md-4">
+            <a href="destinations.html" class="card-link">
+              <div class="destination card">
+                <div class="card-media">
+                  <img src="images/Victoria Peak.jpg" alt="Victoria Peak" />
+                  <video muted loop playsinline preload="none" disablepictureinpicture>
+                    <source
+                      src="videos/Hong Kong Destination.mp4"
+                      type="video/mp4"
+                    />
+                  </video>
+                </div>
+                <h3>Destinations</h3>
+                <p>Discover amazing places in Hong Kong.</p>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-md-4">
+            <a href="food.html" class="card-link">
+              <div class="food card">
+                <div class="card-media">
+                  <img
+                    src="images/Hong Kong Food Photo.jpg"
+                    alt="Hong Kong Food"
+                  />
+                  <video muted loop playsinline preload="none" disablepictureinpicture> 
+                    <source src="videos/Food Video Hero.mp4" type="video/mp4" />
+                  </video>
+                </div>
+                <h3>Food</h3>
+                <p>Discover the delicious flavors and cuisine of Hong Kong.</p>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-md-4">
+            <a href="traveltips.html" class="card-link">
+              <div class="travel-tips card">
+                <div class="card-media">
+                  <img
+                    src="images/Hong Kong Transport Photo.jpg"
+                    alt="Hong Kong Transport"
+                  />
+                  <video muted loop playsinline preload="none" disablepictureinpicture>
+                    <source
+                      src="videos/Hong Kong Transport.mp4"
+                      type="video/mp4"
+                    />
+                  </video>
+                </div>
+                <h3>Travel Tips</h3>
+                <p>Get useful tips for your trip to Hong Kong.</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <h3>HONG KONG GUIDE</h3>
+        <p>Discover the best of Hong Kong.</p>
+
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="destinations.html">Destinations</a>
+          <a href="food.html">Food</a>
+          <a href="traveltips.html">Travel Tips</a>
+        </div>
+
+        <p class="copyright">
+          @ 2026 Hong Kong Guide. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script> <!-- javascript-koodi -->
+  </body>
+</html>

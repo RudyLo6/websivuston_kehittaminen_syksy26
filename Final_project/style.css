@@ -1,0 +1,291 @@
+/* Website Color Palette */
+:root {
+  --primary-color: #b82025;
+  --secondary-color: #20252c;
+  --accent-color: #d8a84e;
+  --background-color: #f5f1e8;
+  --text-color: #252525;
+  --white-color: #ffffff;
+}
+
+/* General Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+/* Navigation Bar */
+header {
+  background-color: var(--secondary-color);
+  padding: 20px 50px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h2 {
+  /* navigointipalkin otsikko */
+  color: var(--white-color);
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+nav ul {
+  /* navigointilista */
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+}
+
+nav ul li a {
+  /* navigointilinkit */
+  color: var(--white-color);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  /* hiiren vieminen linkin päälle */
+  color: var(--accent-color);
+}
+
+/* Hero Section Home sivu*/
+.hero {
+  position: relative;
+  height: 80vh; /* Hero-osio vie 80% näkymän korkeudesta */
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-video {
+  position: absolute; /* Videon asettelu taustalle */
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0; 
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25); /* Tummentaa videota hieman */
+  z-index: 1; /* Asettaa tummentavan kerroksen videon päälle */
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2; /* Asettaa sisällön tummentavan kerroksen päälle */
+  color: var(--white-color);
+}
+
+
+.hero h1 {
+  /* Hero-otsikko */
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  /* Hero-teksti */
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+/* Cards tekstin muotoilu */
+.destination, .food, .travel-tips {
+  padding: 25px;
+  height: 100%;
+  border: none;
+  border-radius: 10px;
+}
+
+/* Cards kuvien muokkaus */
+.card-media {
+  position: relative;
+  height: 160px;
+  overflow: hidden;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.card-media img, 
+.card-media video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-media video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 0.3s ease;  
+}
+
+/* Cards hover efekti */
+.destination, .food, .travel-tips {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.destination:hover, .food:hover, .travel-tips:hover {
+  transform: translateY(-8px); /* Siirtää korttia ylöspäin hover-efektissä */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* Lisää varjo hover-efektissä */
+}
+
+.card-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  height: 100%;
+}
+
+.card-link:hover {
+  text-decoration: none; /* Poistaa alleviivauksen hover-efektissä */
+  color: inherit; /* Säilyttää tekstin värin hover-efektissä */
+}
+
+/* Introduction section tekstin muotoilu */
+.introduction {
+  padding: 60px 20px;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.introduction h2 {
+  font-size: 2rem;
+  color: var(--secondary-color);
+  margin-bottom: 20px;
+}
+
+.introduction p {
+  font-size: 1.1rem;
+  color: var(--text-color);
+  line-height: 1.8;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column; /* Asettaa navigoinnin osat päällekkäin */
+    gap: 15px;
+  }
+
+  nav ul {
+    flex-wrap: wrap; /* sallii linkkien siirtyä seuraavalle riville */
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+}
+
+/* Footer styling */
+.footer {
+  background-color: var(--secondary-color);
+  color: var(--white-color);
+  text-align: center;
+  padding: 40px 20px 20px;
+  margin-top: 50px;
+}
+
+.footer h3 {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: var(--white-color);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: var(--accent-color);
+}
+
+.copyright {
+  font-size: 0.85rem;
+  margin-top: 25px;
+  opacity: 0.7;
+}
+
+/* Food section */
+
+.food-hero {
+  position: relative;
+  height: 50vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.food-hero video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.food-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+  z-index: 1;
+}
+
+food-hero .hero-content {
+  position: relative;
+  z-index: 2;
+  color: var(--white-color);
+}
+
+.food-section {
+    padding-top: 40px;
+    padding-bottom: 60px;       
+}
+
+.food-card {
+    padding: 20px;
+    height: 100%;
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.food-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
