@@ -80,6 +80,10 @@ h3 {
   font-weight: 400;
 }
 
+.footer p {
+  color: var(--white-color);
+}
+
 /* Navigation Bar */
 header {
   background-color: var(--secondary-color);
