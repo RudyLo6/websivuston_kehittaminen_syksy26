@@ -15,11 +15,65 @@
   box-sizing: border-box;
 }
 
+.primary-button {
+  display: inline-block;
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.primary-button:hover {
+  background-color: #94191e;
+}
+
+ /* Fonttien säätely*/
 body {
-  font-family: Arial, sans-serif;
+  font-family: 'Inter', sans-serif;
   line-height: 1.6;
   background-color: var(--background-color);
   color: var(--text-color);
+}
+
+h1, h2, h3, nav h2 {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 600;
+
+}
+
+.destination-hero h1 {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 600;
+  font-size: 3.5rem;
+}
+
+p{
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  line-height: 1.7;
+  color: var(--text-color)
+}
+
+.hero-content p {
+  color: var(--white-color);
+  font-family: 'Oswald', sans-serif;
+  font-weight: 600;
+}
+
+.hero-content h1, .hero-content p {
+  text-shadow: 2px 2px 6px rgba(0, 0, 1, 1);
+}
+
+h2, h3 {
+  color: var(--primary-color);
+  margin-bottom: 25px;
+}
+
+.primary-button {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 400;
 }
 
 /* Navigation Bar */
@@ -77,14 +131,14 @@ nav ul li a:hover {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  z-index: 0; 
+  z-index: 0;
 }
 
 .hero::before {
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba(0, 0, 0, 0.25); /* Tummentaa videota hieman */
+  background: rgba(0, 0, 0, 0.45); /* Tummentaa videota hieman */
   z-index: 1; /* Asettaa tummentavan kerroksen videon päälle */
 }
 
@@ -93,7 +147,6 @@ nav ul li a:hover {
   z-index: 2; /* Asettaa sisällön tummentavan kerroksen päälle */
   color: var(--white-color);
 }
-
 
 .hero h1 {
   /* Hero-otsikko */
@@ -108,7 +161,9 @@ nav ul li a:hover {
 }
 
 /* Cards tekstin muotoilu */
-.destination, .food, .travel-tips {
+.destination,
+.food,
+.travel-tips {
   padding: 25px;
   height: 100%;
   border: none;
@@ -118,13 +173,13 @@ nav ul li a:hover {
 /* Cards kuvien muokkaus */
 .card-media {
   position: relative;
-  height: 160px;
+  height: 190px;
   overflow: hidden;
   border-radius: 8px;
   margin-bottom: 15px;
 }
 
-.card-media img, 
+.card-media img,
 .card-media video {
   width: 100%;
   height: 100%;
@@ -136,17 +191,21 @@ nav ul li a:hover {
   top: 0;
   left: 0;
   opacity: 0;
-  transition: opacity 0.3s ease;  
+  transition: opacity 0.3s ease;
 }
 
 /* Cards hover efekti */
-.destination, .food, .travel-tips {
+.destination,
+.food,
+.travel-tips {
   transition:
     transform 0.3s ease,
     box-shadow 0.3s ease;
 }
 
-.destination:hover, .food:hover, .travel-tips:hover {
+.destination:hover,
+.food:hover,
+.travel-tips:hover {
   transform: translateY(-8px); /* Siirtää korttia ylöspäin hover-efektissä */
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* Lisää varjo hover-efektissä */
 }
@@ -218,6 +277,7 @@ nav ul li a:hover {
   color: var(--white-color);
   text-decoration: none;
   transition: color 0.3s ease;
+  padding: 5px;
 }
 
 .footer-links a:hover {
@@ -258,34 +318,79 @@ nav ul li a:hover {
   z-index: 1;
 }
 
-food-hero .hero-content {
+.food-hero .hero-content {
   position: relative;
   z-index: 2;
   color: var(--white-color);
 }
 
 .food-section {
-    padding-top: 40px;
-    padding-bottom: 60px;       
+  padding-top: 40px;
+  padding-bottom: 60px;
 }
 
 .food-card {
-    padding: 20px;
-    height: 100%;
-    border: none;
-    border-radius: 12px;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 20px;
+  height: 100%;
+  border: none;
+  border-radius: 12px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .food-card img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 8px;
-    margin-bottom: 15px;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
 }
 
 .food-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Destination osio*/
+/* Destination Hero*/
+.destination-hero {
+  position: relative;
+  height: 60vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.destination .hero-video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.destination-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.25);
+  z-index: 1;
+}
+
+.destination-hero .hero-content {
+  position: relative;
+  z-index: 2;
+  color: var(--white-color)
+}
+
+.destination-hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 15px   
+}
+
+.destination-hero p {
+  font-size: 1.2rem
 }
