@@ -126,6 +126,25 @@ nav ul li a:hover {
   color: var(--accent-color);
 }
 
+/* Center navigation on smaller screens */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+  }
+
+  nav ul {
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 0;
+    gap: 15px;
+  }
+}
+
 /* Hero Section Home sivu*/
 .hero {
   position: relative;
