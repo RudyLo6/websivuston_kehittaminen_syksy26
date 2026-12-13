@@ -18,7 +18,6 @@
       rel="stylesheet"
     />
 
-
     <link rel="stylesheet" href="style.css" />
   </head>
 
@@ -31,13 +30,13 @@
           <li><a href="index.html">Home</a></li>
           <li><a href="destinations.html">Destinations</a></li>
           <li><a href="food.html">Food</a></li>
-          <li><a href="traveltips.html">Travel Tips</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
         </ul>
       </nav>
     </header>
 
-    <!-- Main content starts here  -->
     <main>
+      <!-- Main content starts here  -->
       <!-- Hero section -->
       <section class="hero">
         <video autoplay muted loop class="hero-video">
@@ -47,7 +46,7 @@
         <div class="hero-content">
           <h1>Discover Hong Kong</h1>
           <p>Explore the city where tradition meets modern life.</p>
-          <a href="destinations.html" class="btn">Explore Destinations</a>
+          <a href="#explore" class="primary-button">Discover Hong Kong</a>
         </div>
       </section>
 
@@ -62,10 +61,12 @@
         </p>
       </section>
 
-      <!-- Featured Destinations -->
+      <section class="featured container" id="explore"></section>
+
+      <!-- Linkit 3 sivuun, kuvat ja  -->
       <section class="featured container">
         <!-- container bootstrapin joka keskittää-->
-        <h2>Explore Hong Kong</h2>
+        <h2>Discover Hong Kong</h2>
 
         <div class="row">
           <!-- Bootstrapin rivi, johon tulee kolme saraketta/riviä-->
@@ -109,7 +110,7 @@
                     preload="none"
                     disablepictureinpicture
                   >
-                    <source src="videos/Food Video Hero.mp4" type="video/mp4" />
+                    <source src="videos/Hong Kong Food.mp4" type="video/mp4" />
                   </video>
                 </div>
                 <h3>Food</h3>
@@ -119,8 +120,8 @@
           </div>
 
           <div class="col-md-4">
-            <a href="traveltips.html" class="card-link">
-              <div class="travel-tips card">
+            <a href="contact.html" class="card-link">
+              <div class="contact-us card">
                 <div class="card-media">
                   <img
                     src="images/Hong Kong Transport Photo.jpg"
@@ -139,14 +140,85 @@
                     />
                   </video>
                 </div>
-                <h3>Travel Tips</h3>
-                <p>Get useful tips for your trip to Hong Kong.</p>
+                <h3>Contact Us</h3>
+                <p>Have questions? Get in touch with us!</p>
               </div>
             </a>
           </div>
         </div>
       </section>
+
+      <!--Hong Kong Gallery/kuva karuselli. Karusellin asetukset ja toiminnat-->
+      <section class="gallery-section container">
+        <h2>Explore More of Hong Kong</h2>
+
+        <p>
+          Experience the vibrant streets, culture and atmosphere of Hong Kong.
+        </p>
+
+        <div
+          id="HongKongCarousel"
+          class="carousel slide"
+          data-bs-ride="carousel"
+          data-bs-interval="5000"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img
+                src="images/Hong Kong Neon.jpg"
+                class="d-block w-100"
+                alt="Hong Kong neon streets at night"
+              />
+            </div>
+
+            <div class="carousel-item">
+              <img
+                src="images/Hong Kong Street.jpg"
+                class="d-block w-100"
+                alt="Hong Kong street market"
+              />
+            </div>
+
+            <div class="carousel-item">
+              <img
+                src="images/Victoria Harbour.jpg"
+                class="d-block w-100"
+                alt="Victoria Harbour"
+              />
+            </div>
+
+            <div class="carousel-item">
+              <img
+                src="images/Hong Kong City.jpg"
+                class="d-block w-100"
+                alt="Hong Kong city life"
+              />
+            </div>
+          </div>
+
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#HongKongCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#HongKongCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </section>
     </main>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">↑</button>
 
     <footer class="footer">
       <div class="container">
@@ -157,7 +229,7 @@
           <a href="index.html">Home</a>
           <a href="destinations.html">Destinations</a>
           <a href="food.html">Food</a>
-          <a href="traveltips.html">Travel Tips</a>
+          <a href="contact.html">Contact Us</a>
         </div>
 
         <p class="copyright">@ 2026 Hong Kong Guide. All rights reserved.</p>

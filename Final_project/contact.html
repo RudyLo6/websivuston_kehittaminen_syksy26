@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation bar starts here -->
+    <header>
+      <nav>
+        <h2>HONG KONG GUIDE</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="food.html">Food</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="contact-hero">
+        <div class="hero-content">
+          <h1>Contact Us</h1>
+          <p>Have questions about Hong Kong? We'd love to hear from you!</p>
+          <a href="#contact-form" class="primary-button"> Get in Touch </a>
+        </div>
+      </section>
+
+      <!--Contact Form osio-->
+      <section class="contact-section container" id="contact-form">
+        <h2>Get in Touch</h2>
+        <p>Have a question or need more information? Send us a message!</p>
+
+        <form>
+          <!--Name/Nimi-->
+          <div class="mb-3">
+            <label for="name" class="form-label">Your Name</label>
+            <input
+              type="text"
+              class="form-control"
+              id="name"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+
+          <!--Email-->
+          <div class="mb-3">
+            <label for="email" class="form-lbale">Email Address</label>
+            <input
+              type="email"
+              class="form-control"
+              id="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+
+          <!--Subject/Aihe-->
+          <div class="mb-3">
+            <label for="subject" class="form-label">Your Subject</label>
+            <input
+              type="text"
+              class="form-control"
+              id="subject"
+              placeholder="Enter the subject"
+              required
+            />
+          </div>
+
+          <!--Messages/Viesti-->
+          <div class="mb-3">
+            <label for="message" class="form-label">Your Message</label>
+            <textarea
+              class="form-control"
+              id="message"
+              rows="5"
+              placeholder="Write your message here"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="primary-button">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">↑</button>
+
+    <footer class="footer">
+      <div class="container">
+        <h3>HONG KONG GUIDE</h3>
+        <p>Discover the best of Hong Kong.</p>
+
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="destinations.html">Destinations</a>
+          <a href="food.html">Food</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+
+        <p class="copyright">@ 2026 Hong Kong Guide. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
